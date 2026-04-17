@@ -1,7 +1,7 @@
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
 
 # BNN Project Documentation
-
+a
 ### Design Objective
 
 The objective of this project is to implement a 12-neuron Binary Neural Network (BNN) on a Tiny TapeOut ASIC platform. The network is designed to classify an 8-bit binary input, representing environmental or sensor-based signals, into one of four predefined movement categories: turn left, turn right, move forward, or stop.
